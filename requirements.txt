@@ -1,0 +1,9 @@
+# FrameForge Elite – runtime dependencies
+PySide6-Essentials>=6.5
+opencv-python>=4.8
+numpy>=1.24
+av>=12               # PyAV: fast multi-threaded decoding (dav1d for AV1)
+requests>=2.31
+truststore>=0.9      # HTTPS via the Windows certificate store
+# Optional: bundled ffmpeg for frame-accurate clip export WITH audio
+imageio-ffmpeg>=0.4.9
