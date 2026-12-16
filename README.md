@@ -16,9 +16,16 @@
 
 </div>
 
-> 📸 **Screenshots:** Add your app screenshots here — `Extractor` tab, `Classifier` tab, and `Downloader` tab.
-> *(Tip: take a clean screenshot of each tab and drop it in an `assets/screenshots/` folder, then link it here.)*
-
+> 📸 **Screenshots:**
+>
+> **Extractor Tab**
+> ![Extractor](assets/extractor.png)
+>
+> **Classifier Tab**
+> ![Classifier](assets/classifier.png)
+>
+> **Downloader Tab**
+> ![Downloader](assets/downloader.png)
 ---
 
 ## 💡 Why FrameForge Elite?
